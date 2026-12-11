@@ -367,6 +367,19 @@ h2 {
   font-size: 0.94rem;
 }
 
+.research-award {
+  margin-top: 14px !important;
+
+  color: #555a5f !important;
+
+  font-size: 0.9rem;
+  font-weight: 550;
+}
+
+.research-content .project-link {
+  margin-top: 18px;
+}
+
 
 /* Tags */
 
