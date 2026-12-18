@@ -523,6 +523,14 @@ h2 {
   margin: 2px 0;
 }
 
+.education p.education-expected {
+  margin-top: 8px;
+
+  color: #83878b;
+
+  font-size: 0.88rem;
+}
+
 .education-location {
   flex-shrink: 0;
 
